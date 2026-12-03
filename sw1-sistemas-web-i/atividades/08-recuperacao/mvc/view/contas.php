@@ -1,6 +1,6 @@
 <?php
 
-require_once '../controller/ContaController.php';
+require_once '../controller/conta_controller.php';
 ?>
 <!DOCTYPE html>
 <html lang="en">

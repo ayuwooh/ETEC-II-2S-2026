@@ -23,7 +23,7 @@
             </thead>
             <tbody>
                 <?php
-                require_once __DIR__ . '/../controller/UsuarioController.php';
+                require_once __DIR__ . '/../controller/usuario_controller.php';
 
                 $usuarios = call_user_func(['UsuarioController', 'listar']);
 

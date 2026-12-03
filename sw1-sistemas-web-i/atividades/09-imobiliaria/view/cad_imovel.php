@@ -1,6 +1,6 @@
 <?php
 if (isset($_POST['btnSalvar'])) {
-    require_once __DIR__ . '/../controller/ImovelController.php';
+    require_once __DIR__ . '/../controller/imovel_controller.php';
     call_user_func(['ImovelController', 'salvar']);
     header('Location: index.php?action=listarImovel');
 }

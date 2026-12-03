@@ -1,6 +1,6 @@
 <?php
 
-require_once 'ContaBancaria.php';
+require_once 'conta_bancaria.php';
 
 $a = new ContaBancaria();
 $a->setTitular('Juju');

@@ -2,18 +2,18 @@
 
 ## Estrutura
 
-Cada disciplina (`*-nome-da-disciplina/`) segue o mesmo esqueleto:
+Cada disciplina (`*-nome-da-disciplina/`) segue este esqueleto, mantendo
+apenas as pastas que tiverem conteúdo:
 
 ```text
 <disc>/
-├── atividades/    # exercícios e práticas
-├── materiais/     # slides, apostilas e materiais de aula
-├── provas/        # avaliações
+├── atividades/    # exercícios e práticas (sempre presente)
+├── materiais/     # slides, apostilas e materiais de aula (quando houver)
+├── provas/        # avaliações (quando houver)
 └── README.md
 ```
 
-`ptcc-planejamento-do-tcc/` também contém `TCC/`. Pastas sem conteúdo mantêm
-um `.gitkeep` para preservar a estrutura no git.
+Pastas vazias não são versionadas.
 
 ## Nomenclatura
 

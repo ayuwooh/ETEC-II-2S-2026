@@ -37,11 +37,11 @@ function operacao(op) {
 calc();
 
 const images = {
-  negao: 'imgs/negao.jpeg',
-  chick: 'imgs/chick.jpeg',
-  maomao: 'imgs/maomao.jpeg',
-  js: 'imgs/js.jpg',
-  baby: 'imgs/baby.webp',
+  negao: 'img/negao.jpeg',
+  chick: 'img/chick.jpeg',
+  maomao: 'img/maomao.jpeg',
+  js: 'img/js.jpg',
+  baby: 'img/baby.webp',
 };
 
 function changeImg(id) {
@@ -49,9 +49,9 @@ function changeImg(id) {
 }
 
 const images2 = {
-  bomdia: 'imgs/bomdia.gif',
-  boatarde: 'imgs/boatarde.gif',
-  boanoite: 'imgs/boanoite.gif',
+  bomdia: 'img/bomdia.gif',
+  boatarde: 'img/boatarde.gif',
+  boanoite: 'img/boanoite.gif',
 };
 
 function timeImgChange(id) {

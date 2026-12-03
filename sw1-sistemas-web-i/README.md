@@ -16,7 +16,14 @@ Disciplina de desenvolvimento de sistemas web com PHP, abordando lógica de prog
 - [05-produtos](atividades/05-produtos/) — cálculo de produto com desconto
 - [06-login](atividades/06-login/) — login com senha (bcrypt)
 - [07-nota-aluno](atividades/07-nota-aluno/) — média, presença e resultado do aluno (MVC)
+- [08-recuperacao](atividades/08-recuperacao/) — recuperação: lógica, MVC e orientação a objetos
+- [09-imobiliaria](atividades/09-imobiliaria/) — cadastro de imóveis e usuários com MySQL
+
+## Como rodar
+
+- Copie a atividade desejada para o `htdocs` do XAMPP e acesse via `localhost`.
+- Em `09-imobiliaria/`, importe [database/imobiliaria.sql](atividades/09-imobiliaria/database/imobiliaria.sql) no phpMyAdmin e ajuste as credenciais em `conexao.php` se necessário.
 
 ## Provas
 
-Pendente.
+Nenhuma prova arquivada neste semestre.

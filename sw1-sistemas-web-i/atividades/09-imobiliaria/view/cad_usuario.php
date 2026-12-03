@@ -1,6 +1,6 @@
 <?php
 if (isset($_POST['btnSalvar'])) {
-    require_once __DIR__ . '/../controller/UsuarioController.php';
+    require_once __DIR__ . '/../controller/usuario_controller.php';
     call_user_func(['UsuarioController', 'salvar']);
     header('Location: index.php?action=listarUsuario');
 }

@@ -4,7 +4,7 @@ Disciplina de segurança da informação, abordando a tríade CIA (Confidenciali
 
 ## Materiais
 
-- [04_aula_seguranca_de_sistemas_de_informacao.pdf](materiais/04_aula_seguranca_de_sistemas_de_informacao.pdf)
+- [04_aula_seguranca_de_sistemas_de_informacao.pdf](materiais/04_aula_seguranca_de_sistemas_de_informacao.pdf) — aula de segurança de sistemas da informação
 
 ## Atividades
 
@@ -15,4 +15,4 @@ Disciplina de segurança da informação, abordando a tríade CIA (Confidenciali
 
 ## Provas
 
-Pendente.
+Nenhuma prova arquivada neste semestre.
